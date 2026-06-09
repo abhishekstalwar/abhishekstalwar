@@ -3,11 +3,11 @@
 
 
 
-- 🌱 I’m currently learning ** python fullstack **
+- 🌱 I’m currently learning **Python Full-Stack**
 
 - 📑 Check out my resume here - [My Resume](https://drive.google.com/file/d/1Aab-qDDxh53WROVRcBFdrddfZlKBJ-ho/view?usp=drive_link)
  
-- 💬 Ask me about ** frontend and Backend development **
+- 💬 Ask me about **Front-End and Back-End Development**
 
 - 📫 Reach out to me at **abhishektalwar04@gmail.com**
 ## 🌐 Socials:
